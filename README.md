@@ -1,29 +1,32 @@
-# Minsu Suanming · 民俗测算馆
+# 民俗测算馆 · Minsu Suanming
 
-A single-file Chinese metaphysics （命理） web app: BaZi （八字）, Zi Wei Dou Shu （紫微斗数）, marriage compatibility （合婚）, almanac （黄历）, name analysis （姓名五格）, and more — all in one HTML file, no build step, works offline.
+A single-file Chinese metaphysics web app. Open `index.html` in any browser — no build step, no server, works offline. All calculation engines are inlined.
 
-**Open `index.html` in any browser. That is the whole install.**
+## Features (v2.7)
 
-## Highlights
+- **BaZi （八字）**: four pillars with true-solar-time correction (371-city longitude selector), strength/favorable-element analysis, climate adjustment （调候， from 《穷通宝鉴》), six-step guided chart reading, 刑冲合会害 relationship graph, five-element radar
+- **ZiWei DouShu （紫微斗数）**: full chart, 47 classic patterns （格局）, four transformations （四化）
+- **Synastry （合盘）**: two-chart compatibility — five-element complementarity, ten gods, day-master interaction, branch relations, scores by relationship type
+- **LiuYao （六爻纳甲）**: coin/manual line entry, najia, six relatives, six spirits, hidden spirits, void branches
+- **MeiHua （梅花易数）**: time/number/character casting, body-use analysis
+- **ChengGu （称骨算命）**: Yuan Tiangang bone-weight fortune with verses
+- **Daily fortune （每日运势/流日）**, almanac （黄历）, tarot, Western astrology, name five-grid （姓名五格）
+- Lunar or solar birth-date input, unknown-birth-hour mode (three pillars + twelve candidate hour pillars), multiple profiles, one-click structured export to paste into an AI chat
+- Light （新中式宣纸） and dark （玄青古金） themes, mobile friendly
 
-- **Accurate chart casting** powered by [lunar-javascript](https://github.com/6tail/lunar-javascript) (calendar, solar terms to the second, BaZi pillars, Da Yun / Qi Yun) and [iztro](https://github.com/SylarLong/iztro) (Zi Wei Dou Shu), both inlined for offline use.
-- **True solar time correction** with a 371-city longitude selector — birthplace matters, and charts near a two-hour boundary （时辰） flip pillars correctly.
-- **Six-step guided BaZi reading** （看四柱步骤）: 气势 → 强弱 → 病药 → 原局 → 大运 → 流年， each step pre-filled with the chart's data, guiding questions, and per-chart notes you can export as plain text.
-- **刑冲合会害 relationship graph** (ECharts) for the four pillars, plus a five-element radar chart.
-- **Two themes**: 新中式宣纸 (rice-paper light, default) and 玄青古金 (dark), plaque-style pillar cards with a vermilion 日主 seal, unified SVG icons.
-- **Name analysis** with a 6,346-character Kangxi stroke table, five-grid （五格） and three-talent （三才） evaluation.
-- Marriage compatibility, almanac, history records, PDF export, responsive layout for phone and desktop.
+## Built on open source
 
-## Why a single file?
+Engines are integrated, not reinvented. Upstream MIT-licensed projects, with license notices kept in the file:
 
-So it can be sent to anyone, opened anywhere, and kept forever without a server, an account, or a subscription. Your birth data never leaves your device — everything is computed locally in the browser.
+- [lunar-javascript](https://github.com/6tail/lunar-javascript) — calendar / BaZi core
+- [iztro](https://github.com/SylarLong/iztro) — ZiWei charting
+- [ziwei-doushu](https://github.com/Renhuai123/ziwei-doushu) — patterns & four-transformation knowledge
+- [mingyu](https://github.com/Brhiza/mingyu) — MeiHua, LiuYao najia, climate data, synastry, daily fortune
+- [chenggu](https://github.com/chxb/chenggu) — bone-weight tables and verses
+- [ECharts](https://github.com/apache/echarts) — charts
 
-## Credits
+## Usage
 
-- [6tail/lunar-javascript](https://github.com/6tail/lunar-javascript) — MIT
-- [SylarLong/iztro](https://github.com/SylarLong/iztro) — MIT
-- [apache/echarts](https://github.com/apache/echarts) — Apache-2.0
+Download `index.html` and open it. Your data stays in your browser's localStorage; nothing is uploaded.
 
-## Disclaimer
-
-For cultural study and entertainment. Chart casting follows the conventions stated in the app (true solar time on by default); interpretation models are the author's own and differ between schools.
+For entertainment and cultural study. Issues and discussion welcome.
