@@ -1,5 +1,9 @@
 # 民俗测算馆 · Minsu Suanming
 
+**▶ Try it now — no download, no sign-up: [zj280668-rgb.github.io/minsu-suanming](https://zj280668-rgb.github.io/minsu-suanming)**
+
+Three headline tools: **BaZi （八字）** chart reading with true-solar-time correction, **Zi Wei Dou Shu （紫微斗数）**, and **QiMen DunJia （奇门遁甲）** — plus synastry, LiuYao, MeiHua, daily fortune and more below. Every result can be turned into a **one-click share poster** (PNG) to send to friends. Your birth data never leaves your device.
+
 A single-file Chinese metaphysics web app. Open `index.html` in any browser — no build step, no server, works offline. All calculation engines are inlined.
 
 ## Features (v3.0)
